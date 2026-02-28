@@ -1,0 +1,22 @@
+# Blender
+*.blend
+*.blend1
+*.blend2
+*.rpb
+*.stl
+*.obj
+*.fbx
+*.glb
+*.gltf
+*.3mf
+*.ply
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# OS
+.DS_Store
+.vscode/settings.json
